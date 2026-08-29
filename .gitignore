@@ -1,0 +1,6 @@
+packet_log.csv
+arp_devices.csv
+arp_alerts.log
+sniffer_gui_backup.py
+__pycache__/
+*.pyc
